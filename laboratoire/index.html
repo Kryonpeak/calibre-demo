@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laboratoire QA interactif : tester les valeurs limites — CALIBRE</title>
+    <meta name="description" content="Exécutez quatre tests de quantité, corrigez la borne haute et comparez le résultat attendu au résultat observé." />
+    <meta name="robots" content="noindex, follow" />
+    <meta property="og:title" content="Laboratoire QA interactif : tester les valeurs limites — CALIBRE" />
+    <meta property="og:description" content="Exécutez quatre tests de quantité, corrigez la borne haute et comparez le résultat attendu au résultat observé." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="CALIBRE" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Laboratoire QA interactif : tester les valeurs limites — CALIBRE" />
+    <meta name="twitter:description" content="Exécutez quatre tests de quantité, corrigez la borne haute et comparez le résultat attendu au résultat observé." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/calibre-demo/assets/index-CiWtfEgF.js"></script>
+    <link rel="stylesheet" crossorigin href="/calibre-demo/assets/index-Cx-UgpU2.css">
+  </head>
+  <body class="bg-[#FBF8F2] text-[#242225] antialiased">
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width:720px;margin:2rem auto;padding:1.5rem;font-family:sans-serif;line-height:1.55;color:#242225;background:#FBF8F2;border:1px solid #DDD9D4;">
+        <h1 style="font-size:1.75rem;margin:0 0 0.75rem;">Laboratoire de tests</h1>
+        <p>Exécutez quatre tests de quantité, corrigez la borne haute et comparez le résultat attendu au résultat observé.</p>
+        <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;margin:1rem 0;border-color:#DDD9D4;">
+        <thead><tr><th>ID</th><th>Entrée</th><th>Attendu</th><th>Observé</th><th>Statut</th></tr></thead>
+        <tbody>
+          <tr><td>T01</td><td>0</td><td>Refusé</td><td>Refusé</td><td>OK</td></tr>
+          <tr><td>T02</td><td>1</td><td>Accepté</td><td>Accepté</td><td>OK</td></tr>
+          <tr><td>T03</td><td>10</td><td>Accepté</td><td>Accepté</td><td>OK</td></tr>
+          <tr><td>T04</td><td>11</td><td>Refusé</td><td>Accepté</td><td>Échec</td></tr>
+        </tbody>
+      </table>
+      <p>Règle attendue : entiers de 1 à 10 inclus. Dans l’implémentation initiale, la quantité 11 est acceptée par erreur (échec du cas T04, 3 tests réussis sur 4).</p>
+        <p><a href="/calibre-demo/expertises/automatisation-des-tests/">Automatisation des tests</a> · <a href="/calibre-demo/expertises/automatisation-des-tests/regles-metier/">Automatiser les règles métier</a> · <a href="/calibre-demo/ressources/choisir-les-valeurs-limites/">Comment choisir des valeurs limites ?</a> · <a href="/calibre-demo/ressources/lire-un-rapport-de-test/">Comment lire un rapport de test ?</a> · <a href="/calibre-demo/contact/">Parlons de votre projet</a></p>
+      </div>
+    </noscript>
+  </body>
+</html>
